@@ -1,0 +1,39 @@
+{
+  "9th": {
+    "Science": {
+      "Physics": [
+        "What is force?",
+        "Define motion.",
+        "What is speed?"
+      ],
+      "Math": [
+        "Define rational numbers.",
+        "What is a square root?"
+      ]
+    },
+    "Arts": {
+      "English": [
+        "What is a noun?",
+        "Define adjective."
+      ],
+      "Urdu": [
+        "Nazm kya hoti hai?",
+        "Ghazal ki tareef likhein."
+      ]
+    }
+  },
+
+  "10th": {
+    "Science": {
+      "Physics": [
+        "Define velocity.",
+        "State Newton's first law."
+      ]
+    },
+    "Arts": {
+      "English": [
+        "What is a verb?"
+      ]
+    }
+  }
+}
